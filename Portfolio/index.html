@@ -3,53 +3,55 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio Proposal</title>
+    <title>Paola Trejo | Portfolio</title>
     <link rel="stylesheet" href="style.css">
-    <style>
-        .hero-banner {
-            background-color: #fce8e6;
-            text-align: center;
-            padding: 30px;
-        }
-    </style>
 </head>
-<body>
+<body id="top">
 
     <header class="hero-banner">
-        <h1 style="border-bottom: 2px solid #5c3a37; padding-bottom: 10px; color: #4a2e2b;">
-            Paola Trejo - Portfolio
-        </h1>
-        <img src="image.png" class="image">
-        <p>Welcome to my portfolio website! Here is an overview of my background, and skills</p>
-        <p><a href="#contact-section">Contact Section</a></p>
+        <h1>Paola Trejo - Portfolio</h1>
+        <img src="image.png" alt="Paola Trejo portfolio emblem" class="image">
+        <p class="tagline">Welcome to my portfolio website! Here is an overview of my background, projects, and skills.</p>
+        <nav aria-label="Primary navigation">
+            <a href="#about-section">About</a>
+            <a href="#projects-section">Projects</a>
+            <a href="#contact-section">Contact</a>
+        </nav>
     </header>
 
     <main class="container">
-
-        <section class="about-section">
+        <section id="about-section" class="about-section">
             <h2>About Me</h2>
-            <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Consectetur adipiscing elit quisque faucibus ex sapien vitae. Ex sapien vitae pellentesque sem placerat in id.</p>
-            
-            <h3>Highlights</h3>
+            <p>Write 2–3 sentences introducing yourself, your major or interests, and what excites you about front-end and web development.</p>
+
+            <h3>Highlights & Skills</h3>
             <ul>
-                <li>Web Development</li>
-                <li>CSS Styling & Layouts</li>
+                <li>HTML5 Semantic Structure & Accessibility</li>
+                <li>CSS3 Layouts (Flexbox & Responsive Design)</li>
+                <li>Version Control with Git & GitHub</li>
             </ul>
         </section>
-        <section class="content-section">
-            <h2>Projects & Experience</h2>
-            
-            <div class="text-block">
-                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
-                    Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. 
-                    Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. 
-                    Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 
-                </div>
+        <section id="projects-section" class="content-section">
+            <h2>Projects & Experience</h2>
+
+            <article class="text-block">
+                <h3>Project or Experience Title</h3>
+                <p>Describe what you built or did, what tools/languages you used, and what problem it solved or what you learned.</p>
+            </article>
+
+            <article class="text-block">
+                <h3>Second Project or Coursework</h3>
+                <p>Add another project, lab, or experience entry here so your portfolio shows real depth and progress.</p>
+            </article>
         </section>
     </main>
-    <footer id="Contact-section">
-        <img src="image.png" class="image">
+
+    <footer id="contact-section">
+        <h2>Contact</h2>
+        <p>Get in touch: <a href="mailto:paola@example.com">paola@example.com</a></p>
+        <img src="image.png" alt="Paola Trejo emblem" class="image small">
+        <p class="back-to-top"><a href="#top">Back to top</a></p>
     </footer>
 
 </body>
