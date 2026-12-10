@@ -7,33 +7,52 @@
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    color: #1c1613;
-    background-color: #fdecec;
+    color: #0f1f38;
+    background-color: #eef5fc;
 }
 
 strong,
 b,
 .project-link {
-    color: #5a1222;
+    color: #103a71;
 }
 
 .hero-banner {
-    background-color: #f5a5a5;
-    color: #1a0d0d;
+    position: relative;
+    overflow: hidden;
+    background-color: #c9dff5;
+    color: #0a1628;
     text-align: center;
     padding: 36px 20px;
+}
+
+.hero-banner::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("Background image.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 0.2;
+    z-index: 0;
+}
+
+.hero-banner > * {
+    position: relative;
+    z-index: 1;
 }
 
 .hero-banner h1 {
     display: inline-block;
     margin: 0 auto 12px;
-    border-bottom: 2px solid #420814;
+    border-bottom: 2px solid #103a71;
     padding-bottom: 10px;
-    color: #1a0d0d;
+    color: #0a1628;
 }
 
 .hero-banner strong {
-    color: #420814;
+    color: #103a71;
 }
 
 .tagline {
@@ -44,18 +63,19 @@ b,
 nav a {
     display: inline-block;
     margin: 0 10px;
-    color: #1a0d0d;
+    color: #0a1628;
     font-weight: bold;
     text-decoration: none;
     padding: 6px 10px;
     border-radius: 4px;
-    transition: background-color 0.2s ease, color 0.2s ease;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
 }
 
 nav a:hover,
 nav a:focus {
-    background-color: #f9e2e2;
-    color: #420814;
+    background-color: #ffffff;
+    color: #103a71;
+    transform: translateY(-3px);
 }
 
 .container {
@@ -73,7 +93,7 @@ section {
     background: #ffffff;
     padding: 30px;
     border-radius: 8px;
-    box-shadow: 0 4px 12px rgba(28, 22, 19, 0.08);
+    box-shadow: 0 4px 12px rgba(15, 31, 56, 0.08);
 }
 
 .projects-wrapper {
@@ -94,12 +114,12 @@ section {
 }
 
 h2 {
-    color: #5a1222;
+    color: #103a71;
     margin-top: 0;
 }
 
 h3 {
-    color: #1c1613;
+    color: #0f1f38;
     margin-top: 0;
     margin-bottom: 8px;
 }
@@ -113,7 +133,7 @@ p {
 .text-block {
     margin-bottom: 20px;
     padding-bottom: 15px;
-    border-bottom: 1px solid #e5dcd3;
+    border-bottom: 1px solid #d8e6f3;
 }
 
 .text-block:last-child {
@@ -141,17 +161,17 @@ ul {
 footer {
     text-align: center;
     padding: 30px 20px;
-    background-color: #f5a5a5;
-    color: #1a0d0d;
+    background-color: #c9dff5;
+    color: #0a1628;
     margin-top: 40px;
 }
 
 footer h2 {
-    color: #1a0d0d;
+    color: #0a1628;
 }
 
 footer a {
-    color: #420814;
+    color: #103a71;
     font-weight: bold;
 }
 
