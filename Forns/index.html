@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CIS 216 - Contact forms</title>
+    <style>
+        form{
+            display: grid;
+            grid-template-columns: auto;
+            align-items: start;
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <!-- Void element- Can't have children -->
+        <label for="input name" name="name">Enter your name:</label>
+        <input id="input name">
+
+        <fieldset>
+        <legend>What are you bringing?</legend>
+
+        <label> <input type = "checkbox" name="bringing" value="Turkey"> Turkey </label>
+        <label> <input type = "checkbox" name="bringing" value="Cranberry"> Cranberry sauce </label>
+        <label> <input type = "checkbox" name="bringing" value="Baked Potatoes"> Baked potatoes </label>
+
+        </fieldset>
+    
+        <label>What color sweater will you wear? 
+            <input type="color" name="Sweater"></label>
+            
+        <label>What time will you arrive?
+            <input type="time" name="arrival"></label>
+
+        <label>What is your phone number?
+            <input type="tel" name="phone"></label>
+
+        <label>How many pounds of turkey will you eat?
+            <input type= "number" name="lbs-turkey"></label>
+
+        <fieldset> 
+            <legend>What is your favorite dessert?</legend>
+            <input type= "radio" name="dessert?"> Pumpkin pie</label>
+            <input type= "radio" name="dessert?"> Ice cream</label>
+            <input type= "radio" name="dessert?"> Chocolate</label>
+        </fieldset>
+        <label>How hungry are you?
+            <input min="1" max="10" step="1" type="range" name="hunger"></label>
+
+            <input type="submit" value="Submit Form">
+        </form>
+</body>
+</html>
